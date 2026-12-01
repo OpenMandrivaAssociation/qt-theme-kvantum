@@ -132,3 +132,5 @@ rm -rf %{buildroot}%{_datadir}/kde4
 %{_datadir}/Kvantum/KvMojaveMixed1/KvMojaveMixed1.kvconfig
 %{_datadir}/Kvantum/KvMojaveMixed1/KvMojaveMixed1.svg
 %{_datadir}/color-schemes/KvMojaveMixed1.colors
+%{_datadir}/kvantummanager
+%{_datadir}/kvantumpreview
